@@ -1,3 +1,3 @@
-# 模型评估
+# Model evaluation
 
-在此目录保存历史基线、HAR 风格基线和评估代码。比较三组特征时，使用相同的标签日期。主指标为平均绝对误差，单位为基点。
+Keep the historical baselines, HAR-style baseline, and evaluation code here. Use the same target dates when comparing the three feature sets. Report mean absolute error in basis points as the primary metric.

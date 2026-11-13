@@ -1,3 +1,3 @@
-# 模型训练
+# Model training
 
-在此目录保存 Part B 训练代码和模型配置。用 `train` 拟合 Ridge、XGBoost 和 MLP。用 `validation` 选择超参数。
+Keep Part B training code and model configurations here. Fit Ridge, XGBoost, and MLP models on `train`. Select hyperparameters on `validation`.

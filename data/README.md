@@ -1,3 +1,3 @@
-# 开发数据
+# Development data
 
-在仓库根目录执行 `unzip -n part_b_handoff.zip -d data`。交接说明和数据协议随 CSV 一起解压。
+Run `unzip -n part_b_handoff.zip -d data` from the repository root. The archive contains the feature CSVs, handoff notes, and data protocol.

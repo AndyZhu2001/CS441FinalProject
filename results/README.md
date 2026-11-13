@@ -1,3 +1,3 @@
-# 实验结果
+# Experiment results
 
-在此目录保存待共享的预测、指标表和图表。记录每项结果对应的数据切分、模型和特征组。
+Keep predictions, metric tables, and figures for sharing here. Record the data split, model, and feature set for each result.
