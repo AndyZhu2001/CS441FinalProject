@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+/data/features_7.csv
+/data/features_13.csv
+/data/features_14.csv
+/data/part_b_handoff.md
+/data/protocol.json
