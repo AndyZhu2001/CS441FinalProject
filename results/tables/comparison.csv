@@ -1,0 +1,9 @@
+split,model,feature_set,n,mae,rmse,bias,rel_mae_improvement
+development,baseline_mean5,none,1002,42.7053,66.9573,0.0408,0.0000
+development,baseline_mean20,none,1002,46.7647,72.6796,0.2784,-0.0951
+development,baseline_persistence,none,1002,49.9381,73.3592,0.0015,-0.1694
+development,baseline_train_median,none,1002,55.0032,88.5604,-30.5557,-0.2880
+validation,baseline_mean5,none,756,46.5202,70.1154,0.6544,0.0000
+validation,baseline_persistence,none,756,47.6607,71.1894,0.2190,-0.0245
+validation,baseline_mean20,none,756,55.9863,86.0081,2.3310,-0.2035
+validation,baseline_train_median,none,756,62.1889,112.8499,-28.4562,-0.3368
