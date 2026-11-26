@@ -77,7 +77,7 @@ def check_feature_files(protocol):
     return results
 
 
-# ---------- prediction files (Part B's handoff, or placeholders) ----------
+# ---------- prediction files (baselines, HAR and Part B models) ----------
 
 def check_predictions(preds, features):
     results = []

@@ -16,7 +16,8 @@
   "final_target_dates": ["2026-01-01", "2026-10-30"],
   "baseline": {
     "candidates": ["baseline_persistence", "baseline_mean5", "baseline_mean20"],
-    "extra_reference": ["baseline_train_median"],
+    "extra_reference": ["baseline_train_median", "baseline_vix_implied", "har", "har_log", "har_vix"],
+    "extra_reference_note": "Fitted on train only (evaluation/baselines.py). Compared against the selected baseline but never used to select it. Added 2026-11-26, before any 2026 outcome was collected.",
     "selection": "lowest MAE on the selection split among candidates"
   },
   "comparisons": {

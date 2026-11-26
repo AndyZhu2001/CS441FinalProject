@@ -36,7 +36,7 @@ def load_predictions(pred_dir=PRED_DIR):
     files = sorted(Path(pred_dir).glob("*.csv"))
     if not files:
         raise SystemExit(f"no prediction files in {pred_dir}; run "
-                         "`python -m evaluation.placeholder_baselines` first")
+                         "`python -m evaluation.baselines` first")
     preds = pd.concat(
         [pd.read_csv(f, parse_dates=["feature_date", "target_date"], dtype={"feature_set": str})
          for f in files],

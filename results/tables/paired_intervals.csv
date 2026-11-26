@@ -2,6 +2,14 @@ split,comparison,a,b,n,mae_a,mae_b,diff,ci_low,ci_high,rel_improvement,block_len
 validation,vs_baseline,baseline_mean20,baseline_mean5,756,55.9863,46.5202,9.4661,3.1587,16.0384,-0.2035,20,2000,441,True
 validation,vs_baseline,baseline_persistence,baseline_mean5,756,47.6607,46.5202,1.1405,-2.1861,4.3550,-0.0245,20,2000,441,False
 validation,vs_baseline,baseline_train_median,baseline_mean5,756,62.1889,46.5202,15.6687,4.1539,34.1260,-0.3368,20,2000,441,True
+validation,vs_baseline,baseline_vix_implied,baseline_mean5,756,48.6432,46.5202,2.1230,-1.4121,6.5632,-0.0456,20,2000,441,False
+validation,vs_baseline,har,baseline_mean5,756,44.0126,46.5202,-2.5076,-4.1254,-0.8714,0.0539,20,2000,441,True
+validation,vs_baseline,har_log,baseline_mean5,756,43.3448,46.5202,-3.1754,-5.2939,-0.6184,0.0683,20,2000,441,True
+validation,vs_baseline,har_vix,baseline_mean5,756,45.8742,46.5202,-0.6460,-3.7655,2.5623,0.0139,20,2000,441,False
 development,vs_baseline,baseline_mean20,baseline_mean5,1002,46.7647,42.7053,4.0594,1.2771,7.4507,-0.0951,20,2000,441,True
 development,vs_baseline,baseline_persistence,baseline_mean5,1002,49.9381,42.7053,7.2328,4.2168,10.2290,-0.1694,20,2000,441,True
 development,vs_baseline,baseline_train_median,baseline_mean5,1002,55.0032,42.7053,12.2978,7.1647,18.1682,-0.2880,20,2000,441,True
+development,vs_baseline,baseline_vix_implied,baseline_mean5,1002,40.4672,42.7053,-2.2382,-4.9989,0.1154,0.0524,20,2000,441,False
+development,vs_baseline,har,baseline_mean5,1002,41.7239,42.7053,-0.9814,-2.6881,0.3723,0.0230,20,2000,441,False
+development,vs_baseline,har_log,baseline_mean5,1002,40.4539,42.7053,-2.2514,-4.1815,-0.6870,0.0527,20,2000,441,True
+development,vs_baseline,har_vix,baseline_mean5,1002,39.7312,42.7053,-2.9741,-5.7776,-0.7479,0.0696,20,2000,441,True

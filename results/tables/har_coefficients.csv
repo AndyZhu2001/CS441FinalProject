@@ -1,0 +1,15 @@
+model,term,value
+baseline_vix_implied,scale,93.72058986808233
+har,intercept,8.315646552466164
+har,range_1,0.2777098499029479
+har,range_mean_5,0.4038486250722614
+har,range_mean_20,0.2529534655814996
+har_log,intercept,0.27150868179635523
+har_log,range_1,0.21714839244049644
+har_log,range_mean_5,0.39200619365860245
+har_log,range_mean_20,0.32117835127225447
+har_vix,intercept,-26.12970425677011
+har_vix,range_1,0.20404587986848632
+har_vix,range_mean_5,0.3029628379079521
+har_vix,range_mean_20,-0.10879300574261995
+har_vix,vix_close,5.381724788194748
