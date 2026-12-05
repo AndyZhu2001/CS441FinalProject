@@ -1,0 +1,24 @@
+{
+  "model_name": "ridge",
+  "feature_names": [
+    "range_1",
+    "range_mean_5",
+    "return_std_5",
+    "range_mean_20",
+    "return_std_20",
+    "range_mean_60",
+    "return_std_60",
+    "atr14",
+    "bbwidth20",
+    "rsi14",
+    "macd_hist",
+    "volume_ratio",
+    "volume_zscore",
+    "vix_close"
+  ],
+  "params": {
+    "feature_mode": "raw",
+    "log_target": true,
+    "alpha": 3.0
+  }
+}

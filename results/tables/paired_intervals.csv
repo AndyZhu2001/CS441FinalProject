@@ -6,6 +6,26 @@ validation,vs_baseline,baseline_vix_implied,baseline_mean5,756,48.6432,46.5202,2
 validation,vs_baseline,har,baseline_mean5,756,44.0126,46.5202,-2.5076,-4.1254,-0.8714,0.0539,20,2000,441,True
 validation,vs_baseline,har_log,baseline_mean5,756,43.3448,46.5202,-3.1754,-5.2939,-0.6184,0.0683,20,2000,441,True
 validation,vs_baseline,har_vix,baseline_mean5,756,45.8742,46.5202,-0.6460,-3.7655,2.5623,0.0139,20,2000,441,False
+validation,vs_baseline,mlp [13],baseline_mean5,756,39.0767,46.5202,-7.4435,-10.1712,-4.9224,0.1600,20,2000,441,True
+validation,vs_baseline,mlp [14],baseline_mean5,756,38.1397,46.5202,-8.3806,-11.4783,-5.5470,0.1801,20,2000,441,True
+validation,vs_baseline,mlp [7],baseline_mean5,756,41.9557,46.5202,-4.5646,-6.3655,-2.7148,0.0981,20,2000,441,True
+validation,vs_baseline,ridge [13],baseline_mean5,756,40.8015,46.5202,-5.7188,-7.7546,-3.7181,0.1229,20,2000,441,True
+validation,vs_baseline,ridge [14],baseline_mean5,756,39.0641,46.5202,-7.4561,-10.0015,-4.8204,0.1603,20,2000,441,True
+validation,vs_baseline,ridge [7],baseline_mean5,756,43.8298,46.5202,-2.6905,-5.1004,0.6667,0.0578,20,2000,441,False
+validation,vs_baseline,svr_rbf [13],baseline_mean5,756,40.2892,46.5202,-6.2310,-8.6504,-3.8295,0.1339,20,2000,441,True
+validation,vs_baseline,svr_rbf [14],baseline_mean5,756,38.9438,46.5202,-7.5764,-10.0718,-4.9166,0.1629,20,2000,441,True
+validation,vs_baseline,svr_rbf [7],baseline_mean5,756,42.7750,46.5202,-3.7452,-5.2772,-1.8433,0.0805,20,2000,441,True
+validation,vs_baseline,xgboost [13],baseline_mean5,756,41.3137,46.5202,-5.2065,-7.2663,-3.0613,0.1119,20,2000,441,True
+validation,vs_baseline,xgboost [14],baseline_mean5,756,39.9285,46.5202,-6.5917,-8.6734,-4.4086,0.1417,20,2000,441,True
+validation,vs_baseline,xgboost [7],baseline_mean5,756,43.6373,46.5202,-2.8829,-4.7015,-0.5424,0.0620,20,2000,441,True
+validation,feature_set,mlp [13],mlp [7],756,39.0767,41.9557,-2.8789,-5.6235,-1.0705,0.0686,20,2000,441,True
+validation,feature_set,mlp [14],mlp [13],756,38.1397,39.0767,-0.9371,-1.6064,-0.2191,0.0240,20,2000,441,True
+validation,feature_set,ridge [13],ridge [7],756,40.8015,43.8298,-3.0283,-5.9925,-1.1162,0.0691,20,2000,441,True
+validation,feature_set,ridge [14],ridge [13],756,39.0641,40.8015,-1.7374,-4.1048,0.1908,0.0426,20,2000,441,False
+validation,feature_set,svr_rbf [13],svr_rbf [7],756,40.2892,42.7750,-2.4858,-5.1702,-0.3543,0.0581,20,2000,441,True
+validation,feature_set,svr_rbf [14],svr_rbf [13],756,38.9438,40.2892,-1.3454,-2.0277,-0.4353,0.0334,20,2000,441,True
+validation,feature_set,xgboost [13],xgboost [7],756,41.3137,43.6373,-2.3236,-4.8282,-0.6837,0.0532,20,2000,441,True
+validation,feature_set,xgboost [14],xgboost [13],756,39.9285,41.3137,-1.3852,-2.6493,-0.1030,0.0335,20,2000,441,True
 development,vs_baseline,baseline_mean20,baseline_mean5,1002,46.7647,42.7053,4.0594,1.2771,7.4507,-0.0951,20,2000,441,True
 development,vs_baseline,baseline_persistence,baseline_mean5,1002,49.9381,42.7053,7.2328,4.2168,10.2290,-0.1694,20,2000,441,True
 development,vs_baseline,baseline_train_median,baseline_mean5,1002,55.0032,42.7053,12.2978,7.1647,18.1682,-0.2880,20,2000,441,True
@@ -13,3 +33,23 @@ development,vs_baseline,baseline_vix_implied,baseline_mean5,1002,40.4672,42.7053
 development,vs_baseline,har,baseline_mean5,1002,41.7239,42.7053,-0.9814,-2.6881,0.3723,0.0230,20,2000,441,False
 development,vs_baseline,har_log,baseline_mean5,1002,40.4539,42.7053,-2.2514,-4.1815,-0.6870,0.0527,20,2000,441,True
 development,vs_baseline,har_vix,baseline_mean5,1002,39.7312,42.7053,-2.9741,-5.7776,-0.7479,0.0696,20,2000,441,True
+development,vs_baseline,mlp [13],baseline_mean5,1002,38.2036,42.7053,-4.5017,-7.4885,-2.2069,0.1054,20,2000,441,True
+development,vs_baseline,mlp [14],baseline_mean5,1002,37.3853,42.7053,-5.3200,-8.4618,-2.9318,0.1246,20,2000,441,True
+development,vs_baseline,mlp [7],baseline_mean5,1002,40.3530,42.7053,-2.3523,-4.2229,-0.7813,0.0551,20,2000,441,True
+development,vs_baseline,ridge [13],baseline_mean5,1002,38.3768,42.7053,-4.3285,-6.8401,-2.3678,0.1014,20,2000,441,True
+development,vs_baseline,ridge [14],baseline_mean5,1002,37.3409,42.7053,-5.3645,-8.9826,-2.6708,0.1256,20,2000,441,True
+development,vs_baseline,ridge [7],baseline_mean5,1002,40.4375,42.7053,-2.2678,-4.2561,-0.7167,0.0531,20,2000,441,True
+development,vs_baseline,svr_rbf [13],baseline_mean5,1002,38.5287,42.7053,-4.1766,-6.7836,-2.1467,0.0978,20,2000,441,True
+development,vs_baseline,svr_rbf [14],baseline_mean5,1002,37.5008,42.7053,-5.2046,-7.9161,-3.1206,0.1219,20,2000,441,True
+development,vs_baseline,svr_rbf [7],baseline_mean5,1002,40.3620,42.7053,-2.3433,-4.2153,-0.8207,0.0549,20,2000,441,True
+development,vs_baseline,xgboost [13],baseline_mean5,1002,38.6488,42.7053,-4.0565,-6.3616,-2.1359,0.0950,20,2000,441,True
+development,vs_baseline,xgboost [14],baseline_mean5,1002,36.9940,42.7053,-5.7113,-9.0882,-3.3680,0.1337,20,2000,441,True
+development,vs_baseline,xgboost [7],baseline_mean5,1002,40.3847,42.7053,-2.3206,-4.2927,-0.8336,0.0543,20,2000,441,True
+development,feature_set,mlp [13],mlp [7],1002,38.2036,40.3530,-2.1494,-3.6379,-0.8211,0.0533,20,2000,441,True
+development,feature_set,mlp [14],mlp [13],1002,37.3853,38.2036,-0.8183,-1.2994,-0.3399,0.0214,20,2000,441,True
+development,feature_set,ridge [13],ridge [7],1002,38.3768,40.4375,-2.0607,-3.1049,-0.9844,0.0510,20,2000,441,True
+development,feature_set,ridge [14],ridge [13],1002,37.3409,38.3768,-1.0360,-2.6053,0.2891,0.0270,20,2000,441,False
+development,feature_set,svr_rbf [13],svr_rbf [7],1002,38.5287,40.3620,-1.8332,-3.0591,-0.6378,0.0454,20,2000,441,True
+development,feature_set,svr_rbf [14],svr_rbf [13],1002,37.5008,38.5287,-1.0280,-1.5953,-0.4771,0.0267,20,2000,441,True
+development,feature_set,xgboost [13],xgboost [7],1002,38.6488,40.3847,-1.7359,-2.8831,-0.5451,0.0430,20,2000,441,True
+development,feature_set,xgboost [14],xgboost [13],1002,36.9940,38.6488,-1.6547,-3.2297,-0.4847,0.0428,20,2000,441,True
