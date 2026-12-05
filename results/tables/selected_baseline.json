@@ -1,0 +1,9 @@
+{
+  "selection_split": "validation",
+  "selected": "baseline_mean5",
+  "validation_mae": {
+    "baseline_mean20": 55.986346024752926,
+    "baseline_mean5": 46.5202078785824,
+    "baseline_persistence": 47.66071211309698
+  }
+}

@@ -1,0 +1,17 @@
+split,model,feature_set,n,mae,rmse,bias,rel_mae_improvement
+development,har_vix,none,1002,39.7312,58.2906,2.4537,0.0696
+development,har_log,none,1002,40.4539,64.7137,-10.5722,0.0527
+development,baseline_vix_implied,none,1002,40.4672,64.9387,-11.0335,0.0524
+development,har,none,1002,41.7239,62.9537,0.2304,0.0230
+development,baseline_mean5,none,1002,42.7053,66.9573,0.0408,0.0000
+development,baseline_mean20,none,1002,46.7647,72.6796,0.2784,-0.0951
+development,baseline_persistence,none,1002,49.9381,73.3592,0.0015,-0.1694
+development,baseline_train_median,none,1002,55.0032,88.5604,-30.5557,-0.2880
+validation,har_log,none,756,43.3448,70.1204,-10.6887,0.0683
+validation,har,none,756,44.0126,66.0189,1.1953,0.0539
+validation,har_vix,none,756,45.8742,63.1177,15.4491,0.0139
+validation,baseline_mean5,none,756,46.5202,70.1154,0.6544,0.0000
+validation,baseline_persistence,none,756,47.6607,71.1894,0.2190,-0.0245
+validation,baseline_vix_implied,none,756,48.6432,72.8724,3.9285,-0.0456
+validation,baseline_mean20,none,756,55.9863,86.0081,2.3310,-0.2035
+validation,baseline_train_median,none,756,62.1889,112.8499,-28.4562,-0.3368
