@@ -1,0 +1,17 @@
+{
+  "model_name": "ridge",
+  "feature_names": [
+    "range_1",
+    "range_mean_5",
+    "return_std_5",
+    "range_mean_20",
+    "return_std_20",
+    "range_mean_60",
+    "return_std_60"
+  ],
+  "params": {
+    "feature_mode": "log_pos",
+    "log_target": true,
+    "alpha": 0.1
+  }
+}
