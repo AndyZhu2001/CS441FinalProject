@@ -1,5 +1,16 @@
 # Part B Deliverables Report: Training, Model Selection, and Evaluation
 
+> **Final-evaluation update (2026-12-06):** The unchanged primary MLP [14]
+> achieved a 7.30% MAE reduction on 209 independent 2026 target sessions.
+> Its 95% MAE-difference interval was [-5.4667, +0.2553] bps, so the formal
+> success criterion was **not met**. See the [final report](../results/final_2026/REPORT.md).
+> The development results below are supplementary: 2022-2025 was inspected
+> during the pilot, although this training pipeline uses validation for
+> selection. Statements below about exceeding the success target refer only
+> to development-stage numerical results, not formal final acceptance.
+> Final VIX-increment intervals all cross zero; the earlier mechanism
+> explanations should be treated as hypotheses, not established findings.
+
 **Project:** Predicting SPY's Next-Day Intraday Price Range Using Machine Learning (CS 441 Final Project)  
 **Scope:** Part B — Model Training, Hyperparameter Selection, Model Persistence, and Integration with Part C Evaluation  
 **Branch:** `part-b` (branched off `origin/jerry/baselines-har` to reuse Part C's validated baselines, HAR references, and evaluation pipeline)

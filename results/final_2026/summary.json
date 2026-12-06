@@ -1,0 +1,49 @@
+{
+  "primary_model": "mlp",
+  "primary_feature_set": "14",
+  "baseline": "baseline_mean5",
+  "primary_comparison": {
+    "n": 209,
+    "mae_a": 30.487196392114946,
+    "mae_b": 32.889740733390205,
+    "diff": -2.402544341275265,
+    "ci_low": -5.466670484220333,
+    "ci_high": 0.2552609549812174,
+    "rel_improvement": 0.07304844269678767,
+    "block_length": 20,
+    "n_boot": 2000,
+    "seed": 441
+  },
+  "mae_reduction_at_least_5pct": true,
+  "ci_upper_below_zero": false,
+  "success": false,
+  "interpretation": "Only this prespecified comparison determines success. Other intervals are descriptive.",
+  "scored_at_utc": "2026-12-06T20:08:13.942019+00:00",
+  "target_dates": [
+    "2026-01-01",
+    "2026-10-30"
+  ],
+  "expected_sessions": 209,
+  "eligible_sessions": 209,
+  "missing_vix_exclusions": [],
+  "freeze_sha256": "cab1df564e61bac6dad554ac0974d5822dcb8c38b57c7ba22a8e014dfd4f1734",
+  "data_manifest_sha256": "32b53500e77b1c6a12724d52b32633c29c9d2be100cfce2402700894cb59e405",
+  "python": "3.13.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "torch": "2.15.0",
+    "joblib": "1.6.0"
+  },
+  "outputs": {
+    "paired_intervals.csv": "bb515508db426fa6262f5e3b141014c32d933804682f8a663b5a8092791784e2",
+    "baselines.csv": "30cb95cd69e1b31b49eeb4cb740ce095297a8b4e75cedfc854f7ec8ad56cae00",
+    "quarters.csv": "cf30de13bd429870e0aa63fd0086740df4785373e414f98f4d8feb3934f09c79",
+    "comparison.csv": "8510ae0e88a1e531cc88d1e0b286c7ba608d019a91dbbb36cc3a97755a961c74",
+    "attempt.json": "90bf8a57b63a24ab5403031a7ef5b0b329a73e11b21a651a21679f0dbc97d7e5",
+    "models.csv": "20a37e0859571a36514ce50791a73b18c7909733a79d9a44ee548259e7b57619"
+  }
+}

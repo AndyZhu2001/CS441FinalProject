@@ -1,0 +1,37 @@
+{
+  "created_at_utc": "2026-12-06T20:07:52.327799+00:00",
+  "freeze_sha256": "cab1df564e61bac6dad554ac0974d5822dcb8c38b57c7ba22a8e014dfd4f1734",
+  "target_dates": [
+    "2026-01-01",
+    "2026-10-30"
+  ],
+  "expected_sessions": 209,
+  "eligible_sessions": 209,
+  "excluded_missing_same_session_vix": [],
+  "price_basis": "Yahoo quote OHLC, not adjclose; same convention as Part A",
+  "historical_feature_reproduction": "passed for all 5220 rows and all three feature sets",
+  "calendar_source": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+  "calendar_holidays": [
+    "2026-01-01",
+    "2026-01-19",
+    "2026-02-16",
+    "2026-04-03",
+    "2026-05-25",
+    "2026-06-19",
+    "2026-07-03",
+    "2026-09-07",
+    "2026-11-26",
+    "2026-12-25"
+  ],
+  "forecast_time": "After both same-session SPY and VIX observations have been published.",
+  "files": {
+    "data/final_2026/features_13.csv": "d2e28350bb606eca9bea3f7d1926bd996332e04af5a1917d0bc26c04fab51ba4",
+    "data/final_2026/features_14.csv": "7dc328fb5bf3874bdef9623828922d79600beebd49f829b72d70994c693adb3b",
+    "data/final_2026/features_7.csv": "70c89bf8adfe84d3bc904afb0c27135601f99bc06d6762095ca529a17314e344",
+    "data/final_2026/raw/spy_yahoo.json": "cd85d9fc2cca9a156dfef7a73964dee3ef6f8d9e51f109a6f24ef6f1f51d0351",
+    "data/final_2026/raw/spy_yahoo.json.receipt.json": "69685f3ea9e0b999852e80be12fbccf86dc34eb9a3240ecb340571b0dc89db7a",
+    "data/final_2026/raw/vix_cboe.csv": "768a06929407201bd6e943863f641ff3572bce7ef07453bd6728ef6bc95cb0c6",
+    "data/final_2026/raw/vix_cboe.csv.receipt.json": "615edca9fd2cfe77aeb541a1431ddbad21517ffc08fe79bc5c85521455c955e5",
+    "data/final_2026/spy_daily.csv": "7be375576cb235b473ad6e0df6e072484a6f55cb2b4f66773211db429e3f9f45"
+  }
+}

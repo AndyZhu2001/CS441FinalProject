@@ -1,0 +1,13 @@
+{
+  "all_63_frozen_file_hashes_match": true,
+  "raw_and_feature_hashes_match": true,
+  "scored_output_hashes_match": true,
+  "frozen_before_collection_before_scoring": true,
+  "official_primary_metrics_recomputed_from_saved_predictions": true,
+  "primary_decision_matches_both_prespecified_conditions": true,
+  "original_artifacts_rules_and_development_results_unchanged": true,
+  "learned_prediction_rows": 2508,
+  "reference_prediction_rows": 1672,
+  "eligible_sessions": 209,
+  "pre_collection_tests_passed": 27
+}

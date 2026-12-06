@@ -37,3 +37,16 @@ The independent final test period runs from January 1 through October 30, 2026.
 The frozen final-data preparation and one-time scoring procedure are in
 [`evaluation/FINAL_README.md`](evaluation/FINAL_README.md). This uses the existing
 MLP [14] primary and validation-selected baseline without retraining.
+
+## Final holdout outcome
+
+The 2026 holdout contains **209 sessions**, with no missing-input exclusions.
+The unchanged MLP [14] achieved **30.4872 bps MAE**, versus **32.8897 bps** for
+baseline_mean5: a **7.30%** reduction. The paired 95% interval for the MAE
+difference is **[-5.4667, +0.2553] bps**. Because it includes zero, the
+prespecified joint success criterion was **not met**.
+
+See the [final results report](results/final_2026/REPORT.md),
+[machine-readable decision](results/final_2026/summary.json), and
+[data provenance](data/final_2026/manifest.json). No final ranking was used to
+replace the primary model. The 2022-2025 results remain development evidence.
