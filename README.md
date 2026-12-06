@@ -33,3 +33,7 @@ unzip -n part_b_handoff.zip -d data
 | `development` | 1,002 |
 
 The independent final test period runs from January 1 through October 30, 2026.
+
+The frozen final-data preparation and one-time scoring procedure are in
+[`evaluation/FINAL_README.md`](evaluation/FINAL_README.md). This uses the existing
+MLP [14] primary and validation-selected baseline without retraining.
