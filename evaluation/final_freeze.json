@@ -1,0 +1,155 @@
+{
+  "frozen_at_utc": "2026-12-06T20:07:41.749657+00:00",
+  "git_head": "99a8a4af3d77b243642d58020cb9cbac13b56029",
+  "primary": {
+    "model": "mlp",
+    "feature_set": "14",
+    "artifact_dir": "mlp_14"
+  },
+  "reference_baseline": "baseline_mean5",
+  "inference": "All 12 frozen models; only the existing primary vs baseline determines success",
+  "multiplicity": "Other model, feature, HAR and quarterly comparisons are descriptive; no adjustment",
+  "development_status": "2022-2025 was already inspected during the pilot; not an independent holdout",
+  "rules": {
+    "version": 1,
+    "note": "Evaluation rules for Part C. Fix these before looking at any 2026 outcome; later changes must be reported as exploratory.",
+    "units": "bps (10000 * ln(next-session high / low))",
+    "primary_metric": "mae",
+    "secondary_metrics": [
+      "rmse",
+      "bias",
+      "rel_mae_improvement"
+    ],
+    "metric_definitions": {
+      "mae": "mean(|y_pred - y_true|)",
+      "rmse": "sqrt(mean((y_pred - y_true)^2))",
+      "bias": "mean(y_pred - y_true); positive means over-prediction",
+      "rel_mae_improvement": "1 - MAE(model) / MAE(reference baseline)"
+    },
+    "selection_split": "validation",
+    "report_splits": [
+      "validation",
+      "development"
+    ],
+    "final_split": "final",
+    "final_target_dates": [
+      "2026-01-01",
+      "2026-10-30"
+    ],
+    "baseline": {
+      "candidates": [
+        "baseline_persistence",
+        "baseline_mean5",
+        "baseline_mean20"
+      ],
+      "extra_reference": [
+        "baseline_train_median",
+        "baseline_vix_implied",
+        "har",
+        "har_log",
+        "har_vix"
+      ],
+      "extra_reference_note": "Fitted on train only (evaluation/baselines.py). Compared against the selected baseline but never used to select it. Added 2026-11-26, before any 2026 outcome was collected.",
+      "selection": "lowest MAE on the selection split among candidates"
+    },
+    "comparisons": {
+      "model_vs_baseline": "every learned model and feature set against the validation-selected baseline",
+      "feature_set_pairs": [
+        [
+          "13",
+          "7"
+        ],
+        [
+          "14",
+          "13"
+        ]
+      ],
+      "same_target_dates": true
+    },
+    "bootstrap": {
+      "method": "paired moving-block bootstrap of the MAE difference (model minus reference)",
+      "block_length": 20,
+      "n_boot": 2000,
+      "ci_level": 0.95,
+      "interval": "percentile",
+      "seed": 441
+    },
+    "success_criterion": {
+      "split": "final",
+      "reference": "validation-selected baseline",
+      "min_rel_mae_improvement": 0.05,
+      "ci_upper_below": 0.0
+    },
+    "subperiods": {
+      "validation": "year",
+      "development": "year",
+      "final": "quarter"
+    },
+    "multiple_comparisons": "No adjustment. Only the final model vs baseline comparison is used for the success claim; other intervals are descriptive."
+  },
+  "files": {
+    "data/__init__.py": "3940e65f541d6956801e9d346f6dc8cd06aaf5959a7628e317b7b43ee7dafe97",
+    "data/features.py": "9517bcbe1f9942f9ece76972da0a1cba8ad0eef7489bc022f09d8e7857ae15d9",
+    "data/features_13.csv": "bb4fd9ea8250c496f5f877ae30494de1258350ba7a04bf07643cbd2c36e24cb7",
+    "data/features_14.csv": "66e6e562d298a119c2878dc4ac8f3faea0e0a25a84682d04cc3a118d435fdf18",
+    "data/features_7.csv": "3f6ccc7519cfde70d010f316f778106af4d6015a99fa49a4b936b1323f42ddc6",
+    "data/final_history/README.md": "b03ed880363c5a2e36837bbad5a7e28680ecfa396956b30b194e5994ddb35c4a",
+    "data/final_history/spy_daily_through_2025.csv": "00b54f1528a841315cf8aff58ff9709542433ab9a11205d6244548df6c21d1b4",
+    "data/final_history/vix_through_2025.csv": "65ea968cb5f7be003c510b55e96890a77a12f8803ff26fec3e43b0e319ee8552",
+    "data/prepare_final.py": "3171c7639f0411ed2d873311669b325e57bad638faae70afd28c9858892780d4",
+    "data/protocol.json": "233b673076022fe58ce9a3d64715b643b1dbf3203eb06903706ac3d40ad3eb09",
+    "evaluation/__init__.py": "8d563b8403f9de667004cc02c2e82dea82577cfcfe83631b66e65c7fe15a9dd3",
+    "evaluation/baselines.py": "d14373d892635be89435f7b118876334e9c84c0a1ede31553d2a14831441e282",
+    "evaluation/bootstrap.py": "413a0e77612975c563e99de85e9bc83e07fff882f63b3d7bd527ace8507d911e",
+    "evaluation/checks.py": "ea9d42dae17d58d2d389e164f89a4c803addc2b463d6b68a282bee8e45952403",
+    "evaluation/evaluate.py": "d7c8d67a9522f4ba338dfafab70da81443c07cf2eb09372a1c02e7ed577d1e0f",
+    "evaluation/final.py": "eb6ed63fecf80f785c03da260d8d80fd9dd7572a3d86522c552b767362da3446",
+    "evaluation/metrics.py": "1f4bb2be5dc7a2f5154e06dd350e25fc13ffdee728c31a35b9335a670ab312d0",
+    "evaluation/rules.json": "e344f80e777194712e2b04d76c18c06155b0890c934033308f6d72547bb8b0a7",
+    "evaluation/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evaluation/tests/test_baselines.py": "dadf3ddad26cb16bec189f1f7d5f8919584eb860d7265f5274672a83050966f2",
+    "evaluation/tests/test_final.py": "49c5b76bfeddaf6e9e8dcc26c0d44ff3e10fac3ce36873435803de869390494c",
+    "evaluation/tests/test_metrics_bootstrap.py": "12cdf86be1823004538776f4c7232ca99cd387475f933e2ae1d066b9ea4fbaf1",
+    "part_b_handoff.zip": "144c9c12c9253b70768fccef5b0fd6d75a9b1dd49db80795fed6b979a212370b",
+    "requirements.txt": "fef1f65039cc7e82d3f8cd7873307b3228ff18e51b311f32dc55f3dc4bc4a6f1",
+    "results/predictions/baselines.csv": "88dacd125de41da2327325e203801f3e0566a803c5245c86747b28c16b8e61d1",
+    "results/tables/har_coefficients.csv": "ccf4bfe1649dd23e6b4544b7c4e360c585a91b0bac3c845f74c0f12f4b2f7983",
+    "results/tables/selected_baseline.json": "b5da0fd8e7a975f16c5187aee003d420e7573be6517f516d98fa2a21311dc308",
+    "training/__init__.py": "24fbeff85b52b7dfb992fac836afdfadea9ecb4018c58b9a87e2fd7cf57a4307",
+    "training/artifacts/manifest.json": "05a57feb4a3c688dddb6a2619c052f652b00896cb4b0785ffb47044dfd383158",
+    "training/artifacts/mlp_13/metadata.json": "ee99bde115d46185329326107dff9eb3480f1708de18cfd99cb31ea1da1c21ac",
+    "training/artifacts/mlp_13/preprocessor.joblib": "6131cb3a7535851e98d77e658a0d325517cba746fc3c5067f639c124f6062365",
+    "training/artifacts/mlp_13/weights.pt": "6b21b3058a4a30ad180483b62744eda92d2b077e21741c718014e480e77f09a0",
+    "training/artifacts/mlp_14/metadata.json": "38c5336d42d134ac8ff71db1b34a6aef1e87307f852f12659629ed4d2dd944a2",
+    "training/artifacts/mlp_14/preprocessor.joblib": "0bcf1aa78ed9db4c2ba2138490585afd46295da1c42dd5eb9ca65b3174d242c9",
+    "training/artifacts/mlp_14/weights.pt": "9d2fbf570467beb43885cdb84d8557352742f2b346e2e220b4e3f52d05424a87",
+    "training/artifacts/mlp_7/metadata.json": "b00ff6205cb0ba72017657e1efef4244e3d2986ff5ae0d1715b762fe0c19c7df",
+    "training/artifacts/mlp_7/preprocessor.joblib": "031420c97f697b6df8803269987ab167b99ebcf18d62c37bd4dfbfc5c35ac97f",
+    "training/artifacts/mlp_7/weights.pt": "9f8cb0618da54b02f8e44caaa0f71233e8b2a4b4f2ebfbfdbbe0762ce062d1e9",
+    "training/artifacts/ridge_13/metadata.json": "9b23a32032528df8504f67da3bce966b74d4eca12091845aa3d454a1e74f8ac6",
+    "training/artifacts/ridge_13/model.joblib": "eb24bfc12cdeeb3981fa6d138a51da4dd4851669ffbbc40eda6906298aa132dc",
+    "training/artifacts/ridge_14/metadata.json": "b526a18940e560facdb4cd367bfef3437a3b821e3aed46c3c18862e30bbcc16e",
+    "training/artifacts/ridge_14/model.joblib": "c28caf3367c91c1254fe8ceb025b80bd7b465d8f136336b98792a434b905ad20",
+    "training/artifacts/ridge_7/metadata.json": "8f3aa734c01148aaa23f2432b2ff6d3849298e3400980574c55e6d4d2b5426b8",
+    "training/artifacts/ridge_7/model.joblib": "9a9ca7796b5de5aeb014f5b4618c03cd0936c4238267a0130941a2730b214314",
+    "training/artifacts/svr_rbf_13/metadata.json": "ef2504a5fb84f3709f613a7e0b836669ff6b8a7b3221e1b32790234ca86f4e77",
+    "training/artifacts/svr_rbf_13/model.joblib": "b848651a6b83ef9ee050ec058c86748e9ddc35b778386be10d082dc5d13dafb5",
+    "training/artifacts/svr_rbf_14/metadata.json": "03347a4703fec4735825a025d0d0701d3735ff73d88e7e02cfbefd336faeae43",
+    "training/artifacts/svr_rbf_14/model.joblib": "7022d4b3105cc42040982c0535329f043770d4ae6fbad198459429605860dc97",
+    "training/artifacts/svr_rbf_7/metadata.json": "4d4998631ac50de8c372de538bd55669c92036f9e1d37ea68913fa5911838472",
+    "training/artifacts/svr_rbf_7/model.joblib": "59eb96a18c0c923b2d2aa3b85a547394c719889f908cfb3d5883be1768ada394",
+    "training/artifacts/xgboost_13/metadata.json": "a54dae103fb3fd75680e83cf8b079ebee0a40b60f51ca6df19e81dff484d8376",
+    "training/artifacts/xgboost_13/model.joblib": "3d9fa8347bd72c241b9bc68c0a2710304cb00c891671000c14eb552eec6fe99b",
+    "training/artifacts/xgboost_14/metadata.json": "6b7d1ab3d34858b852eafd8620473ab373994a837a90b6086f7ffbfae1dfae13",
+    "training/artifacts/xgboost_14/model.joblib": "01d820a06d0bd310a1bbaeb34f256d7dcaedb33b0b8158b769c9cab4ec90850f",
+    "training/artifacts/xgboost_7/metadata.json": "5ba4a8a59266233a573e596168aadcffbff3ec746e2ee10d16086fb8d8bbaf09",
+    "training/artifacts/xgboost_7/model.joblib": "7c5af0dd2332846d3a6829ccffac890dd9c21f82d6d5624a60a4dc74a4a0ba2a",
+    "training/data.py": "aded004c45fb27edbc21a05abe0b2e150c38977e4cb67eed657b34669f1d376e",
+    "training/diagnostics.py": "f2ae3c37dbe98ce15a0549cb5b71b6bb977adc294eb103d364999627794c7743",
+    "training/models.py": "6bdce8bfbd4fa6ea59a1a69d30cb1c8dbdfcedb00695bfefa9a0b58c7769c52e",
+    "training/predict.py": "ae5ad9811eecdbf45990c0984686b8ee2bb643fb35d57be6890db0392c3b2ea5",
+    "training/tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "training/tests/test_training.py": "720f579b049dd6612b44f79d3087f3c78c3b5582009c9ade40c70e96beac37a1",
+    "training/train.py": "9b43f64b7d2cc48f125d3e42c2fbd4a3d04d793bd90277030e084d6949228d8f"
+  }
+}
