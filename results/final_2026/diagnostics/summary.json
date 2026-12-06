@@ -1,0 +1,19 @@
+{
+  "status": "post-hoc exploratory diagnostics; official decision unchanged",
+  "gain_definition": "MAE(baseline_mean5) minus MAE(MLP14); positive favors MLP",
+  "regime_variable": "available range_mean_5 on feature_date",
+  "regime_cuts_bps": [
+    79.98610315776254,
+    123.45347425956523
+  ],
+  "regime_cut_source": "terciles of training period only",
+  "gain_change_final_minus_development_bps": -2.9174892661447394,
+  "descriptive_gain_change_ci": [
+    -6.8198997737217315,
+    1.0176947768334859
+  ],
+  "arithmetic_composition_component_bps": -1.5865206464149464,
+  "arithmetic_within_regime_component_bps": -1.330968619729793,
+  "decomposition_formula": "mix=sum((w_final-w_dev)*(g_final+g_dev)/2); within=sum((w_final+w_dev)/2*(g_final-g_dev))",
+  "caution": "Regime definitions and diagnostics chosen after final scoring. Decomposition is arithmetic, not causal. Cross-period interval assumes independent periods. No multiplicity correction."
+}

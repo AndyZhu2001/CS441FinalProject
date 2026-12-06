@@ -1,0 +1,7 @@
+split,component,gain_bps
+development,baseline_to_MLP7,2.3523441232576516
+development,MLP7_to_MLP13,2.1493976287992496
+development,MLP13_to_MLP14,0.8182918553630927
+final,baseline_to_MLP7,1.0709230786125588
+final,MLP7_to_MLP13,1.2794035802387498
+final,MLP13_to_MLP14,0.05221768242395086
