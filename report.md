@@ -5,8 +5,8 @@
 | Group Member Names | NetIDs |
 |:---|:---|
 | Jianrui (Jerry) Zhang | jerry12 |
-| Mingru (Andy) Zhu | [TODO: NetID] |
-| [TODO: name] | [TODO: NetID] |
+| Mingru Zhu | mingruz2 |
+| Jiaming Xu | jx53 |
 
 ## 1. Problem Description
 
@@ -243,8 +243,8 @@ Raw 2026 downloads: [data/final_2026/raw](https://github.com/AndyZhu2001/CS441Fi
 
 ### Group member contributions
 
-- **Mingru (Andy) Zhu:** project setup and data collection pipeline (SPY and VIX downloads, feature construction, data protocol); 2026 test-data collection with the frozen preparation and one-time scoring; the retrained train/validation/test experiment and its handoff package; slides.
-- **[TODO: name] (GitHub `flashfire1001`):** model training pipeline for Ridge, RBF SVR, XGBoost and MLP; hyperparameter search; saving and reloading models; training diagnostics.
+- **Mingru Zhu:** project setup and data collection pipeline (SPY and VIX downloads, feature construction, data protocol); 2026 test-data collection with the frozen preparation and one-time scoring; the retrained train/validation/test experiment and its handoff package; slides.
+- **Jiaming Xu (GitHub `flashfire1001`):** model training pipeline for Ridge, RBF SVR, XGBoost and MLP; hyperparameter search; saving and reloading models; training diagnostics.
 - **Jianrui (Jerry) Zhang:** evaluation framework (metrics, paired moving-block bootstrap, data and prediction integrity checks, comparison tables); simple baselines and the HAR, HAR-log, HAR-VIX and VIX-implied reference models; code review of the training and evaluation branches; this report.
 
 ### Did group members contribute roughly equally or unequally?
