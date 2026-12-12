@@ -1,11 +1,10 @@
-"""Make the two report figures from the unzipped 2026-12-08 handoff package.
-Usage: python report_figures/make_figures.py <unzipped package dir> report_figures"""
-import sys, pandas as pd, matplotlib
+"""Make the two report figures from the original frozen 2026 results.
+Usage, from the repo root: python report_figures/make_figures.py"""
+import pandas as pd, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
-pkg, out = sys.argv[1], sys.argv[2]
-q = pd.read_csv(f"{pkg}/results/test_quarters.csv"); q["feature_set"]=q.feature_set.astype(str)
-p = pd.read_csv(f"{pkg}/results/test_predictions.csv"); p["feature_set"]=p.feature_set.astype(str)
-iv = pd.read_csv(f"{pkg}/results/test_paired_intervals.csv")
+src, out = "results/final_2026", "report_figures"
+p = pd.concat([pd.read_csv(f"{src}/{n}.csv") for n in ["models", "baselines"]]); p["feature_set"]=p.feature_set.astype(str)
+iv = pd.read_csv(f"{src}/paired_intervals.csv")
 # Fig 1: test MAE gain vs baseline with 95% CI, learned models
 v = iv[(iv.comparison=="vs_baseline")].copy()
 v["gain"]=-v["diff"]; v["lo"]=-v.ci_high; v["hi"]=-v.ci_low
