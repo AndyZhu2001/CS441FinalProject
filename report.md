@@ -2,7 +2,7 @@
 
 CS 441 Final Project Report, Fall 2026
 
-**Team:** [Name / NetID], [Name / NetID], [Name / NetID]
+**Team:** Jianrui (Jerry) Zhang / jerry12, Mingru (Andy) Zhu / [NetID], [Name / NetID]
 
 **Code and data:** https://github.com/AndyZhu2001/CS441FinalProject (branch `retrained-team-handoff-2026-12-08`; the full package with data, models and results is `handoffs/2026-12-08/CS441_Team_Handoff_2026-12-08.zip`)
 
@@ -284,7 +284,7 @@ The handoff package includes the processed data for all three splits, the 12 tra
 
 - **Mingru (Andy) Zhu:** project setup and data collection pipeline (SPY and VIX downloads, feature construction, data protocol); 2026 test-data collection with the frozen preparation and one-time scoring; the retrained train/validation/test experiment and its handoff package; slides.
 - **[Name] (GitHub `flashfire1001`):** model training pipeline for Ridge, RBF SVR, XGBoost and MLP; hyperparameter search; saving and reloading models; training diagnostics.
-- **Jerry [Last name]:** evaluation framework (metrics, paired moving-block bootstrap, data and prediction integrity checks, comparison tables); simple baselines and the HAR, HAR-log, HAR-VIX and VIX-implied reference models; code review of the training and evaluation branches; this report.
+- **Jianrui (Jerry) Zhang:** evaluation framework (metrics, paired moving-block bootstrap, data and prediction integrity checks, comparison tables); simple baselines and the HAR, HAR-log, HAR-VIX and VIX-implied reference models; code review of the training and evaluation branches; this report.
 
 ## Acknowledgements
 
