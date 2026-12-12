@@ -16,3 +16,4 @@ p:has(+ table) { break-after: avoid; }
 th, td { padding: 2pt 6pt; }
 p, li { line-height: 1.38; }
 h3 + p:has(em) { break-after: avoid; }
+body { font-variant-ligatures: none; }
