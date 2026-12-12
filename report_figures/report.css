@@ -1,0 +1,18 @@
+@page { size: Letter; margin: 0.7in 0.85in; }
+body { font: 10.5pt/1.45 Helvetica, Arial, sans-serif; color: #111; max-width: none; margin: 0; padding: 0; }
+h1 { font-size: 19pt; margin: 0 0 8pt; }
+h2 { font-size: 15pt; border-bottom: 1.5px solid #333; padding-bottom: 3pt; margin: 0 0 8pt; break-before: page; }
+h2#problem-description, h2#acknowledgments-attribution { break-before: auto; margin-top: 18pt; }
+h3 { font-size: 12pt; margin: 14pt 0 4pt; break-after: avoid; }
+h3 + p em { color: #555; font-size: 9.5pt; }
+p, li { orphans: 3; widows: 3; } p { margin: 0 0 7pt; } li { margin-bottom: 4pt; }
+table { border-collapse: collapse; width: 100%; margin: 6pt 0 10pt; font-size: 9pt; break-inside: avoid; }
+th, td { border: 1px solid #bbb; padding: 3pt 6pt; vertical-align: top; } th { background: #f0f0f0; }
+img { display: block; max-width: 88%; max-height: 4.1in; margin: 8pt auto 4pt; } p:has(img) { break-inside: avoid; break-after: avoid; }
+code { font-size: 9pt; } a { color: #1155cc; overflow-wrap: anywhere; }
+mark { background: #ffe34d; }
+col { width: auto !important; }
+p:has(+ table) { break-after: avoid; }
+th, td { padding: 2pt 6pt; }
+p, li { line-height: 1.38; }
+h3 + p:has(em) { break-after: avoid; }
