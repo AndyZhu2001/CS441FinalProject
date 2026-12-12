@@ -247,9 +247,9 @@ Raw 2026 downloads: [data/final_2026/raw](https://github.com/AndyZhu2001/CS441Fi
 ### Group member contributions
 
 - **Mingru Zhu:** project setup and data collection pipeline (SPY and VIX downloads, feature construction, data protocol); 2026 test-data collection with the frozen preparation and one-time scoring; the retrained train/validation/test experiment and its handoff package; slides.
-- **Jiaming Xu (GitHub `flashfire1001`):** model training pipeline for Ridge, RBF SVR, XGBoost and MLP; hyperparameter search; saving and reloading models; training diagnostics.
-- **Jianrui (Jerry) Zhang:** evaluation framework (metrics, paired moving-block bootstrap, data and prediction integrity checks, comparison tables); simple baselines and the HAR, HAR-log, HAR-VIX and VIX-implied reference models; code review of the training and evaluation branches; this report.
+- **Jiaming Xu (GitHub `flashfire1001`):** model training pipeline for Ridge, RBF SVR, XGBoost and MLP; hyperparameter search; saving and reloading models; training diagnostics; a written training and results report (`training/REPORT.md`) that this report draws on.
+- **Jianrui (Jerry) Zhang:** evaluation framework (metrics, paired moving-block bootstrap, data and prediction integrity checks, comparison tables); simple baselines and the HAR, HAR-log, HAR-VIX and VIX-implied reference models; code review of the training branch; putting together this final report in the course template.
 
 ### Did group members contribute roughly equally or unequally?
 
-[TODO: the group decides and fills this in]
+Roughly equally.
