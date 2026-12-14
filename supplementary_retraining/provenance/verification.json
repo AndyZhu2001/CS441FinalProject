@@ -1,0 +1,20 @@
+{
+  "verified_at_utc": "2026-12-08T02:55:22.048053+00:00",
+  "preserved_original_files": 114,
+  "original_freeze": "passed",
+  "new_selection_freeze": "passed",
+  "trials": 876,
+  "selected_configurations": 12,
+  "test_sessions_per_configuration": 209,
+  "test_prediction_max_abs_reproduction_error_bps": 0.0,
+  "python": "3.13.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "torch": "2.15.0",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  }
+}

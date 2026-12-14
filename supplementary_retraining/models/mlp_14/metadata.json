@@ -1,0 +1,48 @@
+{
+  "model_name": "mlp",
+  "feature_names": [
+    "range_1",
+    "range_mean_5",
+    "return_std_5",
+    "range_mean_20",
+    "return_std_20",
+    "range_mean_60",
+    "return_std_60",
+    "atr14",
+    "bbwidth20",
+    "rsi14",
+    "macd_hist",
+    "volume_ratio",
+    "volume_zscore",
+    "vix_close"
+  ],
+  "params": {
+    "feature_mode": "raw",
+    "target_mode": "log_l1",
+    "hidden_dims": [
+      64,
+      32
+    ],
+    "dropout": 0.15,
+    "weight_decay": 0.01,
+    "lr": 0.003,
+    "batch_size": 256,
+    "max_epochs": 250,
+    "patience": 25,
+    "residual_linear": true,
+    "seeds": [
+      441,
+      442,
+      443,
+      444,
+      445
+    ]
+  },
+  "best_epochs": [
+    48,
+    91,
+    99,
+    48,
+    94
+  ]
+}

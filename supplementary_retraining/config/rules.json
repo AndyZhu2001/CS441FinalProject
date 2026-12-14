@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "note": "Supplementary experiment after original test inspection; selection uses 2024\u20132025 validation only.",
+  "units": "bps (10000 * ln(next-session high / low))",
+  "primary_metric": "mae",
+  "secondary_metrics": [
+    "rmse",
+    "bias",
+    "rel_mae_improvement"
+  ],
+  "metric_definitions": {
+    "mae": "mean(|y_pred - y_true|)",
+    "rmse": "sqrt(mean((y_pred - y_true)^2))",
+    "bias": "mean(y_pred - y_true); positive means over-prediction",
+    "rel_mae_improvement": "1 - MAE(model) / MAE(reference baseline)"
+  },
+  "selection_split": "validation",
+  "report_splits": [
+    "validation"
+  ],
+  "final_split": "test",
+  "final_target_dates": [
+    "2026-01-01",
+    "2026-10-30"
+  ],
+  "baseline": {
+    "candidates": [
+      "baseline_persistence",
+      "baseline_mean5",
+      "baseline_mean20"
+    ],
+    "extra_reference": [
+      "baseline_train_median",
+      "baseline_vix_implied",
+      "har",
+      "har_log",
+      "har_vix"
+    ],
+    "extra_reference_note": "Fitted on train only (evaluation/baselines.py). Compared against the selected baseline but never used to select it. Added 2026-11-26, before any 2026 outcome was collected.",
+    "selection": "lowest MAE on the selection split among candidates"
+  },
+  "comparisons": {
+    "model_vs_baseline": "every learned model and feature set against the validation-selected baseline",
+    "feature_set_pairs": [
+      [
+        "13",
+        "7"
+      ],
+      [
+        "14",
+        "13"
+      ]
+    ],
+    "same_target_dates": true
+  },
+  "bootstrap": {
+    "method": "paired moving-block bootstrap of the MAE difference (model minus reference)",
+    "block_length": 20,
+    "n_boot": 2000,
+    "ci_level": 0.95,
+    "interval": "percentile",
+    "seed": 441
+  },
+  "success_criterion": {
+    "split": "test",
+    "reference": "validation-selected baseline",
+    "min_rel_mae_improvement": 0.05,
+    "ci_upper_below": 0.0
+  },
+  "subperiods": {
+    "validation": "year",
+    "test": "quarter"
+  },
+  "multiple_comparisons": "No adjustment. Only the final model vs baseline comparison is used for the success claim; other intervals are descriptive."
+}

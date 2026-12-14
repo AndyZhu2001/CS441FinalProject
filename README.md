@@ -16,6 +16,7 @@
 | Project Proposal | [`docs/CS 441 Final Project Proposal.md`](docs/CS%20441%20Final%20Project%20Proposal.md) |
 | Model Training & Selection Report | [`training/REPORT.md`](training/REPORT.md) |
 | 2026 Holdout Evaluation & Diagnostics | [`results/final_2026/REPORT.md`](results/final_2026/REPORT.md) · [`results/final_2026/summary.json`](results/final_2026/summary.json) · [`results/final_2026/diagnostics/README.md`](results/final_2026/diagnostics/README.md) |
+| Supplementary Retraining Robustness Check | [`supplementary_retraining/REPORT.md`](supplementary_retraining/REPORT.md) · [`supplementary_retraining/reproduce.py`](supplementary_retraining/reproduce.py) |
 
 ## Problem & Key Findings
 
@@ -33,6 +34,7 @@
 | [`training/`](training/) | Training pipeline, model wrappers, saved artifacts for all 12 selected models, diagnostics, and tests |
 | [`evaluation/`](evaluation/) | Baseline/HAR implementations, paired moving-block bootstrap, frozen 2026 evaluation pipeline, and tests |
 | [`results/`](results/) | Predictions, comparison tables, tuning logs, figures, and 2026 holdout & diagnostic reports |
+| [`supplementary_retraining/`](supplementary_retraining/) | Self-contained 2005–2023 / 2024–2025 / 2026 chronological-split retraining check (`reproduce.py`, `training/search.py`, 12 models, data, and metrics) |
 | [`requirements.txt`](requirements.txt) | Python package dependencies |
 
 ## Data Splits

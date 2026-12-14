@@ -1,0 +1,18 @@
+{
+  "packaged_on": "2026-12-08",
+  "source_experiment": "experiments/temporal_2026/run_20261207",
+  "source_primary": "mlp [14]",
+  "source_selection_freeze_sha256": "fd1462868c2a91a7af949c91a7af21628e326d602ff746f1119edeafa8ea3ad9",
+  "source_presentation_sha256": "6faea4bdffe4a937064339d4ac55dc708f8a5cac0cce2509643c9e4e13f510a8",
+  "package_changes": [
+    "Merged train, validation and test feature tables without reformatting numeric strings.",
+    "Normalized test row split labels to test.",
+    "Copied current model artifacts without changing bytes.",
+    "Extracted the original search and selection functions without the earlier split runner.",
+    "Added standalone verification and optional retuning entry point."
+  ],
+  "search_functions_extracted": [
+    "build_search_grid",
+    "tune_and_select"
+  ]
+}

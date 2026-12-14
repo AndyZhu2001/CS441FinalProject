@@ -1,0 +1,32 @@
+{
+  "primary_model": "mlp",
+  "primary_feature_set": "14",
+  "baseline": "baseline_mean5",
+  "primary_comparison": {
+    "n": 209,
+    "mae_a": 30.562764127505215,
+    "mae_b": 32.889740733390205,
+    "diff": -2.3269766058849917,
+    "ci_low": -5.640643351387327,
+    "ci_high": 0.659179704758282,
+    "rel_improvement": 0.07075083457628495,
+    "block_length": 20,
+    "n_boot": 2000,
+    "seed": 441
+  },
+  "mae_reduction_at_least_5pct": true,
+  "ci_upper_below_zero": false,
+  "success": false,
+  "interpretation": "Supplementary evaluation after original test inspection. Selection used validation only. Intervals are conditional descriptive evidence, not a new untouched confirmatory test.",
+  "status": "supplementary_after_original_test_inspection",
+  "test_target_dates": [
+    "2026-01-02",
+    "2026-10-30"
+  ],
+  "counts": {
+    "train": 4720,
+    "validation": 502
+  },
+  "selection_frozen_at_utc": "2026-12-08T02:54:48.024402+00:00",
+  "scored_at_utc": "2026-12-08T02:55:14.096521+00:00"
+}

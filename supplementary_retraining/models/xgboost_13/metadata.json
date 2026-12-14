@@ -1,0 +1,31 @@
+{
+  "model_name": "xgboost",
+  "feature_names": [
+    "range_1",
+    "range_mean_5",
+    "return_std_5",
+    "range_mean_20",
+    "return_std_20",
+    "range_mean_60",
+    "return_std_60",
+    "atr14",
+    "bbwidth20",
+    "rsi14",
+    "macd_hist",
+    "volume_ratio",
+    "volume_zscore"
+  ],
+  "params": {
+    "target_mode": "log_l1",
+    "max_depth": 3,
+    "min_child_weight": 15,
+    "reg_lambda": 2.0,
+    "reg_alpha": 0.0,
+    "learning_rate": 0.03,
+    "subsample": 0.75,
+    "colsample_bytree": 0.8,
+    "n_estimators": 1000,
+    "early_stopping_rounds": 40,
+    "seed": 441
+  }
+}

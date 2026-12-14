@@ -1,0 +1,25 @@
+{
+  "model_name": "svr_rbf",
+  "feature_names": [
+    "range_1",
+    "range_mean_5",
+    "return_std_5",
+    "range_mean_20",
+    "return_std_20",
+    "range_mean_60",
+    "return_std_60",
+    "atr14",
+    "bbwidth20",
+    "rsi14",
+    "macd_hist",
+    "volume_ratio",
+    "volume_zscore"
+  ],
+  "params": {
+    "feature_mode": "log_pos",
+    "log_target": true,
+    "C": 10.0,
+    "gamma": 0.01,
+    "epsilon": 0.08
+  }
+}

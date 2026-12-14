@@ -1,0 +1,7 @@
+{
+  "training_only_scalers_checked": 9,
+  "unscaled_tree_models": 3,
+  "minimum_validation_candidate_verified": 12,
+  "five_seed_mlp_ensembles_verified": 3,
+  "original_and_new_baseline_on_identical_209_dates": "passed"
+}

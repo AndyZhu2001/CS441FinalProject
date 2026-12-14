@@ -1,0 +1,25 @@
+Start ridge [7], 32 candidates
+Completed ridge [7]: validation MAE=36.335038, 0.1s
+Start svr_rbf [7], 160 candidates
+Completed svr_rbf [7]: validation MAE=35.033888, 133.5s
+Start xgboost [7], 72 candidates
+Completed xgboost [7]: validation MAE=36.006765, 4.7s
+Start mlp [7], 28 candidates
+Completed mlp [7]: validation MAE=35.259015, 47.3s
+Start ridge [13], 32 candidates
+Completed ridge [13]: validation MAE=33.197536, 0.1s
+Start svr_rbf [13], 160 candidates
+Completed svr_rbf [13]: validation MAE=33.143084, 140.1s
+Start xgboost [13], 72 candidates
+Completed xgboost [13]: validation MAE=34.110102, 4.1s
+Start mlp [13], 28 candidates
+Completed mlp [13]: validation MAE=32.702886, 69.7s
+Start ridge [14], 32 candidates
+Completed ridge [14]: validation MAE=32.009716, 0.1s
+Start svr_rbf [14], 160 candidates
+Completed svr_rbf [14]: validation MAE=32.012979, 139.1s
+Start xgboost [14], 72 candidates
+Completed xgboost [14]: validation MAE=32.032722, 6.2s
+Start mlp [14], 28 candidates
+Completed mlp [14]: validation MAE=31.674542, 74.1s
+SELECTION FROZEN: {"model": "mlp", "feature_set": "14"}; baseline=baseline_mean5

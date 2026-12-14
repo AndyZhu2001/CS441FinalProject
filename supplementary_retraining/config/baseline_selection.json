@@ -1,0 +1,8 @@
+{
+  "selected": "baseline_mean5",
+  "validation_mae": {
+    "baseline_mean20": 44.72883348486757,
+    "baseline_mean5": 39.504791537573844,
+    "baseline_persistence": 42.715521858903635
+  }
+}

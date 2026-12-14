@@ -233,7 +233,7 @@ Training, validation and development data: [data/](https://github.com/AndyZhu200
 
 2026 test data: [data/final_2026](https://github.com/AndyZhu2001/CS441FinalProject/tree/main/data/final_2026)
 
-Supplementary retraining package (zip): [CS441_Team_Handoff_2026-12-08.zip](https://github.com/AndyZhu2001/CS441FinalProject/blob/retrained-team-handoff-2026-12-08/handoffs/2026-12-08/CS441_Team_Handoff_2026-12-08.zip)
+Supplementary retraining data, models and code: [supplementary_retraining/](https://github.com/AndyZhu2001/CS441FinalProject/tree/main/supplementary_retraining)
 
 Raw 2026 downloads: [data/final_2026/raw](https://github.com/AndyZhu2001/CS441FinalProject/tree/main/data/final_2026/raw)
 

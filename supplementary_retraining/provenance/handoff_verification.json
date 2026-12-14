@@ -1,0 +1,17 @@
+{
+  "checked_on": "2026-12-08",
+  "standalone_verification_from_outside_repository": "passed",
+  "split_counts": {
+    "train": 4720,
+    "validation": 502,
+    "test": 209
+  },
+  "saved_model_predictions_verified": 12,
+  "reference_forecasts_verified": 8,
+  "max_abs_test_prediction_difference_bps": 0.0,
+  "validation_selection_and_primary_interval": "passed",
+  "optional_retune_smoke_test": "one Ridge candidate in each of three feature sets passed; full retuning was not repeated during packaging",
+  "search_and_selection_functions": "AST identical to original functions",
+  "model_artifacts": "byte-identical to latest trained artifacts",
+  "preserved_original_files": 114
+}
