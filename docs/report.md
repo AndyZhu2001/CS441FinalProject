@@ -219,7 +219,7 @@ Downloading daily prices is easy. The effort went into making sure the evaluatio
 
 ## 5. Video
 
-<https://github.com/AndyZhu2001/CS441FinalProject/blob/main/final%20presentation%20video.mp4>
+<https://mediaspace.illinois.edu/media/t/1_f9ra4xn7>
 
 ## 6. Acknowledgments / Attribution
 
