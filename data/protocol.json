@@ -1,0 +1,78 @@
+{
+  "spy_csv_sha256": "00b54f1528a841315cf8aff58ff9709542433ab9a11205d6244548df6c21d1b4",
+  "vix_source": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+  "vix_snapshot_sha256": "65ea968cb5f7be003c510b55e96890a77a12f8803ff26fec3e43b0e319ee8552",
+  "forecast_time": "After both same-session SPY and VIX observations have been published.",
+  "vix_missing": "Exclude unavailable same-session VIX from every feature set.",
+  "target": "10000 * ln(next trading session SPY high / low)",
+  "splits": {
+    "train": [
+      "2005-01-01",
+      "2019-01-01"
+    ],
+    "validation": [
+      "2019-01-01",
+      "2022-01-01"
+    ],
+    "development": [
+      "2022-01-01",
+      "2026-01-01"
+    ]
+  },
+  "final_holdout_target_dates": [
+    "2026-01-01",
+    "2026-10-30"
+  ],
+  "feature_sets": {
+    "7": [
+      "range_1",
+      "range_mean_5",
+      "return_std_5",
+      "range_mean_20",
+      "return_std_20",
+      "range_mean_60",
+      "return_std_60"
+    ],
+    "13": [
+      "range_1",
+      "range_mean_5",
+      "return_std_5",
+      "range_mean_20",
+      "return_std_20",
+      "range_mean_60",
+      "return_std_60",
+      "atr14",
+      "bbwidth20",
+      "rsi14",
+      "macd_hist",
+      "volume_ratio",
+      "volume_zscore"
+    ],
+    "14": [
+      "range_1",
+      "range_mean_5",
+      "return_std_5",
+      "range_mean_20",
+      "return_std_20",
+      "range_mean_60",
+      "return_std_60",
+      "atr14",
+      "bbwidth20",
+      "rsi14",
+      "macd_hist",
+      "volume_ratio",
+      "volume_zscore",
+      "vix_close"
+    ]
+  },
+  "counts": {
+    "train": 3462,
+    "validation": 756,
+    "development": 1002
+  },
+  "dates_excluded_for_missing_vix": {
+    "train": [],
+    "validation": [],
+    "development": []
+  }
+}

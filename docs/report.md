@@ -80,7 +80,7 @@ In the quiet example the model landed about 4 bps from the truth. In the volatil
 
 **What validation picked.** The lowest validation MAE (38.14 bps) came from the **MLP on 14 features**: hidden layers 64 and 32, log-transformed inputs, raw target with L1 loss, weight decay 0.001, no skip connection. SVR (38.94), Ridge (39.06) and XGBoost (39.93) on 14 features were not far behind, so we wouldn't read much into which family "won."
 
-![](results/figures/training_curves.png)
+![](../results/figures/training_curves.png)
 
 **Figure 1.** Training and validation error for the MLP [14] (left) and XGBoost [14] (right). Training error keeps falling after validation error stops improving, which is why we stop early.
 
@@ -225,17 +225,17 @@ Downloading daily prices is easy. The effort went into making sure the evaluatio
 
 ### Link to your code
 
-<https://github.com/AndyZhu2001/CS441FinalProject/tree/jerry/final-report>
+<https://github.com/AndyZhu2001/CS441FinalProject/tree/main>
 
 ### Link to your data
 
-Training, validation and development data: [part_b_handoff.zip](https://github.com/AndyZhu2001/CS441FinalProject/blob/jerry/final-report/part_b_handoff.zip)
+Training, validation and development data: [data/](https://github.com/AndyZhu2001/CS441FinalProject/tree/main/data)
 
-2026 test data: [data/final_2026](https://github.com/AndyZhu2001/CS441FinalProject/tree/jerry/final-report/data/final_2026)
+2026 test data: [data/final_2026](https://github.com/AndyZhu2001/CS441FinalProject/tree/main/data/final_2026)
 
-Supplementary retraining package (zip): [CS441_Team_Handoff_2026-12-08.zip](https://github.com/AndyZhu2001/CS441FinalProject/blob/jerry/final-report/handoffs/2026-12-08/CS441_Team_Handoff_2026-12-08.zip)
+Supplementary retraining package (zip): [CS441_Team_Handoff_2026-12-08.zip](https://github.com/AndyZhu2001/CS441FinalProject/blob/retrained-team-handoff-2026-12-08/handoffs/2026-12-08/CS441_Team_Handoff_2026-12-08.zip)
 
-Raw 2026 downloads: [data/final_2026/raw](https://github.com/AndyZhu2001/CS441FinalProject/tree/jerry/final-report/data/final_2026/raw)
+Raw 2026 downloads: [data/final_2026/raw](https://github.com/AndyZhu2001/CS441FinalProject/tree/main/data/final_2026/raw)
 
 ### External citations or resources
 

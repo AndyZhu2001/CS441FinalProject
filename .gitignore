@@ -4,9 +4,7 @@ __pycache__/
 .venv/
 .pytest_cache/
 .ipynb_checkpoints/
-
-/data/features_7.csv
-/data/features_13.csv
-/data/features_14.csv
-/data/part_b_handoff.md
-/data/protocol.json
+~$*.docx
+~$*.pptx
+~$*.xlsx
+/final-pre/
