@@ -10,7 +10,7 @@ import numpy as np
 import pandas as pd
 from evaluation.bootstrap import block_indices
 from evaluation.final import load_freeze, verify_hashes
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 OUT=ROOT/'results/final_2026/diagnostics'
 
 def main():
