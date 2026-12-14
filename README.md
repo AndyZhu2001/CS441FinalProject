@@ -13,6 +13,7 @@
 | Final Project Report (Course Template) | [`docs/Final Project Report.docx`](docs/Final%20Project%20Report.docx) |
 | Final Report (PDF & Markdown) | [`docs/report.pdf`](docs/report.pdf) · [`docs/report.md`](docs/report.md) |
 | Presentation Slides | [`docs/CS441_Final_Slides_slide15_2026.pptx`](docs/CS441_Final_Slides_slide15_2026.pptx) |
+| Presentation Video | [`final presentation video.mp4`](final%20presentation%20video.mp4) |
 | Project Proposal | [`docs/CS 441 Final Project Proposal.md`](docs/CS%20441%20Final%20Project%20Proposal.md) |
 | Model Training & Selection Report | [`training/REPORT.md`](training/REPORT.md) |
 | 2026 Holdout Evaluation & Diagnostics | [`results/final_2026/REPORT.md`](results/final_2026/REPORT.md) · [`results/final_2026/summary.json`](results/final_2026/summary.json) · [`results/final_2026/diagnostics/README.md`](results/final_2026/diagnostics/README.md) |
