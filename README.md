@@ -10,7 +10,7 @@
 
 | Deliverable | Path |
 | :--- | :--- |
-| Final Project Report (Course Template) | [`docs/CS 441 - Final Project.docx`](docs/CS%20441%20-%20Final%20Project.docx) |
+| Final Project Report (Course Template) | [`docs/Final Project Report.docx`](docs/Final%20Project%20Report.docx) |
 | Final Report (PDF & Markdown) | [`docs/report.pdf`](docs/report.pdf) · [`docs/report.md`](docs/report.md) |
 | Presentation Slides | [`docs/CS441_Final_Slides_slide15_2026.pptx`](docs/CS441_Final_Slides_slide15_2026.pptx) |
 | Project Proposal | [`docs/CS 441 Final Project Proposal.md`](docs/CS%20441%20Final%20Project%20Proposal.md) |
@@ -35,6 +35,7 @@
 | [`evaluation/`](evaluation/) | Baseline/HAR implementations, paired moving-block bootstrap, frozen 2026 evaluation pipeline, and tests |
 | [`results/`](results/) | Predictions, comparison tables, tuning logs, figures, and 2026 holdout & diagnostic reports |
 | [`supplementary_retraining/`](supplementary_retraining/) | Self-contained 2005–2023 / 2024–2025 / 2026 chronological-split retraining check (`reproduce.py`, `training/search.py`, 12 models, data, and metrics) |
+| [`part_b_handoff.zip`](part_b_handoff.zip) | Frozen Part A data archive (preserved for `evaluation/final_freeze.json` SHA-256 verification) |
 | [`requirements.txt`](requirements.txt) | Python package dependencies |
 
 ## Data Splits
